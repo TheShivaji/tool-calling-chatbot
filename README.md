@@ -6,8 +6,9 @@ An intelligent AI-powered customer support chatbot that uses **LLM tool calling*
 
 ## 🖥️ Demo UI
 
-
-::contentReference[oaicite:0]{index=0}
+<p align="center">
+  <img src="assets/chatbot.png" width="700"/>
+</p>
 
 
 > Interactive chatbot built with Gradio for real-time conversations.
