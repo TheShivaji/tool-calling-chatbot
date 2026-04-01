@@ -8,6 +8,7 @@ An intelligent AI-powered customer support chatbot that uses **LLM tool calling*
 
 <p align="center">
   <img src="assets/chatbot.png" width="700"/>
+  <img src="assets/Natu kaka.png" width="700"/>
 </p>
 
 
